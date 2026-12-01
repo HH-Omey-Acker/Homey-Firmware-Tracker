@@ -1,5 +1,14 @@
 [
   {
+    "version": "1.18.21",
+    "date": "2026-12-01",
+    "dateSource": "discovered",
+    "description": "November 30, 2026\n<ul>\n<li>Fixed an issue where new Advanced Flow cards could land in a different position than the preview showed, including after scrolling.</li>\n<li>Fixed gaps in the selection outline around Any and Delay cards in Advanced Flow.</li>\n<li>Fixed an issue where text on the device firmware update button could be cut off.</li>\n</ul>",
+    "descriptionText": "November 30, 2026\n \n- Fixed an issue where new Advanced Flow cards could land in a different position than the preview showed, including after scrolling.\n- Fixed gaps in the selection outline around Any and Delay cards in Advanced Flow.\n- Fixed an issue where text on the device firmware update button could be cut off.",
+    "channel": null,
+    "firstSeenAt": "2026-12-01T02:07:52.626Z"
+  },
+  {
     "version": "1.18.20",
     "date": "2026-11-18",
     "dateSource": "discovered",

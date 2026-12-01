@@ -1,5 +1,14 @@
 [
   {
+    "version": "13.5.5",
+    "date": "2026-12-01",
+    "dateSource": "discovered",
+    "description": "Core\n<ul>\n<li>Reduces memory usage of Homey’s main process.</li>\n<li>Updates translations.</li>\n<li>Updates the built-in web app.</li>\n<li>Various security fixes.</li>\n<li>Corrects currency for several countries.</li>\n</ul>\nFlow\n<ul>\n<li>Folders that still contain Flows or other folders can no longer be deleted.</li>\n</ul>\nZigbee\n<ul>\n<li>Updates various components to the latest version.</li>\n<li>Various stability and performance improvements.</li>\n<li>Fixes an issue where pairing some battery-powered Zigbee devices could fail or stall.</li>\n</ul>",
+    "descriptionText": "Core\n \n- Reduces memory usage of Homey’s main process.\n- Updates translations.\n- Updates the built-in web app.\n- Various security fixes.\n- Corrects currency for several countries.\nFlow\n \n- Folders that still contain Flows or other folders can no longer be deleted.\nZigbee\n \n- Updates various components to the latest version.\n- Various stability and performance improvements.\n- Fixes an issue where pairing some battery-powered Zigbee devices could fail or stall.",
+    "channel": null,
+    "firstSeenAt": "2026-12-01T02:07:47.534Z"
+  },
+  {
     "version": "13.5.4",
     "date": "2026-11-09",
     "dateSource": "discovered",
