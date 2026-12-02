@@ -1,5 +1,14 @@
 [
   {
+    "version": "1.18.22",
+    "date": "2026-12-02",
+    "dateSource": "discovered",
+    "description": "December 1, 2026\n<ul>\n<li>Fixed an issue where idle thermostat tiles showed only the measured temperature when it differed from the target.</li>\n</ul>",
+    "descriptionText": "December 1, 2026\n \n- Fixed an issue where idle thermostat tiles showed only the measured temperature when it differed from the target.",
+    "channel": null,
+    "firstSeenAt": "2026-12-02T02:35:10.250Z"
+  },
+  {
     "version": "1.18.21",
     "date": "2026-12-01",
     "dateSource": "discovered",
