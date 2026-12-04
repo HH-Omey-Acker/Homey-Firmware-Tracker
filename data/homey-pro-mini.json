@@ -1,5 +1,14 @@
 [
   {
+    "version": "13.6.0-rc.4",
+    "date": "2026-12-04",
+    "dateSource": "discovered",
+    "description": "<p><strong>Energy</strong></p>\n<ul>\n<li>Fixes an issue where resetting part of a day's Energy report could make that month show as empty in the year overview.</li>\n</ul>",
+    "descriptionText": "Energy \n \n- Fixes an issue where resetting part of a day's Energy report could make that month show as empty in the year overview.",
+    "channel": "beta",
+    "firstSeenAt": "2026-12-04T20:53:59.719Z"
+  },
+  {
     "version": "13.6.0-rc.3",
     "date": "2026-12-02",
     "dateSource": "discovered",

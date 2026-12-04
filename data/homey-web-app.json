@@ -1,5 +1,14 @@
 [
   {
+    "version": "1.18.23",
+    "date": "2026-12-04",
+    "dateSource": "discovered",
+    "description": "December 4, 2026\n<ul>\n<li>Added Schedules cards to the card picker in Flow and Advanced Flow on Homeys that support Schedules.</li>\n<li>Updated the device image in the Homey Portal shortcut editor.</li>\n</ul>",
+    "descriptionText": "December 4, 2026\n \n- Added Schedules cards to the card picker in Flow and Advanced Flow on Homeys that support Schedules.\n- Updated the device image in the Homey Portal shortcut editor.",
+    "channel": null,
+    "firstSeenAt": "2026-12-04T20:54:06.040Z"
+  },
+  {
     "version": "1.18.22",
     "date": "2026-12-02",
     "dateSource": "discovered",
