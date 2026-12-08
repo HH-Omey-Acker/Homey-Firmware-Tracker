@@ -1,5 +1,14 @@
 [
   {
+    "version": "13.6.0-rc.1",
+    "date": "2026-12-02",
+    "dateSource": "official",
+    "description": "<p><strong>Energy</strong></p><ul><li>Fixes an issue where a discharging home battery lowered the live energy usage, sometimes below zero.</li></ul>",
+    "descriptionText": "Energy \n \n- Fixes an issue where a discharging home battery lowered the live energy usage, sometimes below zero.",
+    "channel": "beta",
+    "firstSeenAt": "2026-12-08T02:02:03.480Z"
+  },
+  {
     "version": "13.5.5",
     "date": "2026-11-18",
     "dateSource": "official",

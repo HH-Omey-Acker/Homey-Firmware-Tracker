@@ -1,5 +1,14 @@
 [
   {
+    "version": "13.6.0",
+    "date": "2026-12-08",
+    "dateSource": "discovered",
+    "description": "Energy\n<ul>\n<li>Apps can now exclude devices from Energy by default (developer documentation).</li>\n<li>Fixes an issue where the Exclude from Energy setting disappeared for some devices, preventing users from including them again.</li>\n<li>Fixes an issue where resetting part of a day’s Energy report could make that month show as empty in the year overview.</li>\n</ul>\nEnergy Dongle\n<ul>\n<li>Adds a setting to choose the active gas or water meter when more than one is detected.</li>\n<li>Adds a setting to keep the P1 passthrough port enabled.</li>\n<li>Adds correction multipliers for DLMS smart meters that report values off by a fixed factor.</li>\n</ul>\nMatter\n<ul>\n<li>Fixes an issue where a thermostat could ignore a new target temperature when its mode changed at the same time, for example from a Flow.</li>\n<li>Fixes duplicate Sensor Settings groups on Matter devices with several sensors.</li>\n</ul>\nDevices\n<ul>\n<li>Fixes an issue where the pairing screen could keep loading when the driver image failed to load.</li>\n</ul>\nZigbee\n<ul>\n<li>Adds support for removing unknown nodes in Developer Tools.</li>\n</ul>\nBLE\n<ul>\n<li>Fixes an issue where apps stopped receiving Bluetooth advertisements after Homey Bridge reconnected.</li>\n</ul>",
+    "descriptionText": "Energy\n \n- Apps can now exclude devices from Energy by default (developer documentation).\n- Fixes an issue where the Exclude from Energy setting disappeared for some devices, preventing users from including them again.\n- Fixes an issue where resetting part of a day’s Energy report could make that month show as empty in the year overview.\nEnergy Dongle\n \n- Adds a setting to choose the active gas or water meter when more than one is detected.\n- Adds a setting to keep the P1 passthrough port enabled.\n- Adds correction multipliers for DLMS smart meters that report values off by a fixed factor.\nMatter\n \n- Fixes an issue where a thermostat could ignore a new target temperature when its mode changed at the same time, for example from a Flow.\n- Fixes duplicate Sensor Settings groups on Matter devices with several sensors.\nDevices\n \n- Fixes an issue where the pairing screen could keep loading when the driver image failed to load.\nZigbee\n \n- Adds support for removing unknown nodes in Developer Tools.\nBLE\n \n- Fixes an issue where apps stopped receiving Bluetooth advertisements after Homey Bridge reconnected.",
+    "channel": null,
+    "firstSeenAt": "2026-12-08T02:02:00.481Z"
+  },
+  {
     "version": "13.5.5",
     "date": "2026-12-01",
     "dateSource": "discovered",

@@ -1,5 +1,14 @@
 [
   {
+    "version": "13.6.0",
+    "date": "2026-12-07",
+    "dateSource": "official",
+    "description": "<p><strong>Energy</strong></p><ul><li><p>Apps can now exclude devices from Energy by default (docs).</p></li><li><p>Fixes an issue where the Exclude from Energy setting disappeared for some devices, preventing users from including them again.</p></li><li><p>Fixes an issue where resetting part of a day’s Energy report could make that month show as empty in the year overview.</p></li></ul><p><strong>Energy Dongle</strong></p><ul><li><p>Adds a setting to choose the active gas or water meter when Homey Energy Dongle detects more than one.</p></li><li><p>Adds a setting to keep the P1 passthrough port enabled.</p></li><li><p>Adds correction multipliers for DLMS smart meters that report values off by a fixed factor.</p></li></ul><p><strong>Devices</strong></p><ul><li><p>Fixes an issue where the pairing screen could keep loading when the driver image failed to load.</p></li></ul><p><strong>Zigbee</strong></p><ul><li><p>Adds support for removing unknown nodes in Developer Tools.</p></li></ul><p><strong>BLE</strong></p><ul><li><p>Fixes an issue where apps stopped receiving Bluetooth advertisements after Homey Bridge reconnected.</p></li></ul>",
+    "descriptionText": "Energy \n \n- Apps can now exclude devices from Energy by default (docs).\n- Fixes an issue where the Exclude from Energy setting disappeared for some devices, preventing users from including them again.\n- Fixes an issue where resetting part of a day’s Energy report could make that month show as empty in the year overview.\n Energy Dongle \n \n- Adds a setting to choose the active gas or water meter when Homey Energy Dongle detects more than one.\n- Adds a setting to keep the P1 passthrough port enabled.\n- Adds correction multipliers for DLMS smart meters that report values off by a fixed factor.\n Devices \n \n- Fixes an issue where the pairing screen could keep loading when the driver image failed to load.\n Zigbee \n \n- Adds support for removing unknown nodes in Developer Tools.\n BLE \n \n- Fixes an issue where apps stopped receiving Bluetooth advertisements after Homey Bridge reconnected.",
+    "channel": "stable",
+    "firstSeenAt": "2026-12-08T02:02:01.848Z"
+  },
+  {
     "version": "13.5.4",
     "date": "2026-11-12",
     "dateSource": "official",
