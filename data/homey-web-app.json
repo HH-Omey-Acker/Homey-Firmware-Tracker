@@ -1,5 +1,14 @@
 [
   {
+    "version": "1.18.24",
+    "date": "2026-12-10",
+    "dateSource": "discovered",
+    "description": "December 9, 2026\n<ul>\n<li>Fixed a security issue.</li>\n</ul>",
+    "descriptionText": "December 9, 2026\n \n- Fixed a security issue.",
+    "channel": null,
+    "firstSeenAt": "2026-12-10T03:04:25.925Z"
+  },
+  {
     "version": "1.18.23",
     "date": "2026-12-04",
     "dateSource": "discovered",
