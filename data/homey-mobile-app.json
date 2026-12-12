@@ -1,10 +1,19 @@
 [
   {
+    "version": "10.3.0",
+    "date": "2026-12-12",
+    "dateSource": "discovered",
+    "description": "<ul>\n<li>You can now set up and control Homey Portal in the app.</li>\n\n\n\n<li>Added live power readings when you press and hold house labels in Energy.</li>\n\n\n\n<li>Fixed overlapping dates and value precision in Energy charts.</li>\n\n\n\n<li>Fixed the missing Homey icon on Apple Watch faces.</li>\n</ul>",
+    "descriptionText": "- You can now set up and control Homey Portal in the app.\n- Added live power readings when you press and hold house labels in Energy.\n- Fixed overlapping dates and value precision in Energy charts.\n- Fixed the missing Homey icon on Apple Watch faces.",
+    "channel": null,
+    "firstSeenAt": "2026-12-12T09:37:45.670Z"
+  },
+  {
     "version": "11.0.0",
     "date": "2026-11-18",
     "dateSource": "discovered",
-    "description": "<ul>\n<li>🕘 Introducing Homey Schedules: Set up weekly routines for your devices.<br><br>—  For example, one Schedule can keep your kitchen lights at full brightness from sunrise to 9 AM and at 50% from 5 to 10 PM on weekdays. <br>— The Flows tab is now called Automation and brings your Flows and Schedules together. <br><br>Note: Available on Homey Pro (2023 — 2026), Homey Pro mini and Homey Self-Hosted Server with Homey software v13.5.5 or later. Coming soon to Homey Cloud.</li>\n</ul>",
-    "descriptionText": "- 🕘 Introducing Homey Schedules: Set up weekly routines for your devices. — For example, one Schedule can keep your kitchen lights at full brightness from sunrise to 9 AM and at 50% from 5 to 10 PM on weekdays. — The Flows tab is now called Automation and brings your Flows and Schedules together. Note: Available on Homey Pro (2023 — 2026), Homey Pro mini and Homey Self-Hosted Server with Homey software v13.5.5 or later. Coming soon to Homey Cloud.",
+    "description": "<ul>\n<li>🕘 Introducing Homey Schedules: Set up weekly routines for your devices.<br><br>— For example, one Schedule can keep your kitchen lights at full brightness from sunrise to 9 AM and at 50% from 5 to 10 PM on weekdays. <br>— The Flows tab is now called Automation and brings your Flows and Schedules together. <br><br>Note: Schedules is available on Homey Cloud. On Homey Pro (2023–2026), Homey Pro mini, and Homey Self-Hosted Server, Schedules require Homey software v13.6.0 or later.</li>\n\n\n\n<li>Added a choice of Thread network for new devices. Requires iOS 27 or later.</li>\n</ul>",
+    "descriptionText": "- 🕘 Introducing Homey Schedules: Set up weekly routines for your devices. — For example, one Schedule can keep your kitchen lights at full brightness from sunrise to 9 AM and at 50% from 5 to 10 PM on weekdays. — The Flows tab is now called Automation and brings your Flows and Schedules together. Note: Schedules is available on Homey Cloud. On Homey Pro (2023–2026), Homey Pro mini, and Homey Self-Hosted Server, Schedules require Homey software v13.6.0 or later.\n- Added a choice of Thread network for new devices. Requires iOS 27 or later.",
     "channel": null,
     "firstSeenAt": "2026-11-18T20:33:29.962Z"
   },
