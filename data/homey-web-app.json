@@ -1,5 +1,14 @@
 [
   {
+    "version": "1.18.25",
+    "date": "2026-12-15",
+    "dateSource": "discovered",
+    "description": "December 14, 2026\n<ul>\n<li>Improved navigation on smaller screens by automatically collapsing the sidebar to give you more space.</li>\n<li>Added Display &amp; Sounds, Screensaver and Return to Home settings for Homey Portal.</li>\n<li>Added the ability to select lights and speakers from any zone for Homey Portal’s Double Tap action.</li>\n<li>Fixed an issue where device tiles could show a measurement instead of the selected Any Alarm indicator.</li>\n<li>Fixed the Swedish Settings label wrapping incorrectly in the navigation menu.</li>\n</ul>",
+    "descriptionText": "December 14, 2026\n \n- Improved navigation on smaller screens by automatically collapsing the sidebar to give you more space.\n- Added Display & Sounds, Screensaver and Return to Home settings for Homey Portal.\n- Added the ability to select lights and speakers from any zone for Homey Portal’s Double Tap action.\n- Fixed an issue where device tiles could show a measurement instead of the selected Any Alarm indicator.\n- Fixed the Swedish Settings label wrapping incorrectly in the navigation menu.",
+    "channel": null,
+    "firstSeenAt": "2026-12-15T13:57:53.686Z"
+  },
+  {
     "version": "1.18.24",
     "date": "2026-12-10",
     "dateSource": "discovered",
