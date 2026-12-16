@@ -1,5 +1,14 @@
 [
   {
+    "version": "1.18.26",
+    "date": "2026-12-16",
+    "dateSource": "discovered",
+    "description": "December 15, 2026\n<ul>\n<li>Added an Auto appearance option that follows your system’s light or dark mode.</li>\n<li>Simplified the Flow sidebar by showing folders and Flows directly below the filter.</li>\n<li>Improved drag and drop when organizing Flows and folders.</li>\n<li>Improved keyboard navigation in the Flow sidebar.</li>\n<li>Added the option to import Flows from the + menu by holding Alt.</li>\n</ul>",
+    "descriptionText": "December 15, 2026\n \n- Added an Auto appearance option that follows your system’s light or dark mode.\n- Simplified the Flow sidebar by showing folders and Flows directly below the filter.\n- Improved drag and drop when organizing Flows and folders.\n- Improved keyboard navigation in the Flow sidebar.\n- Added the option to import Flows from the + menu by holding Alt.",
+    "channel": null,
+    "firstSeenAt": "2026-12-16T08:36:37.690Z"
+  },
+  {
     "version": "1.18.25",
     "date": "2026-12-15",
     "dateSource": "discovered",
