@@ -1,5 +1,14 @@
 [
   {
+    "version": "13.7.0-rc.5",
+    "date": "2026-12-16",
+    "dateSource": "discovered",
+    "description": "<p><strong>System</strong></p>\n<ul>\n<li>Updates the built-in web app.</li>\n</ul>",
+    "descriptionText": "System \n \n- Updates the built-in web app.",
+    "channel": "beta",
+    "firstSeenAt": "2026-12-16T21:05:23.916Z"
+  },
+  {
     "version": "13.7.0-rc.4",
     "date": "2026-12-14",
     "dateSource": "discovered",

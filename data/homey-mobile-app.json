@@ -678,7 +678,7 @@
     "version": "7.0.0",
     "date": "2026-01-01",
     "dateSource": "discovered",
-    "description": "<ul>\n<li>The all-new Homey app is here! We've refreshed the design, increased the performance, and made everything feel smoother — all for a better smart home experience.</li>\n</ul>",
+    "description": "<ul>\n<li>The all-new Homey app is here! We've refreshed the design, increased the performance, and made everything feel smoother — all for a better smart home experience.</li>\n</ul>\n<p></p>",
     "descriptionText": "- The all-new Homey app is here! We've refreshed the design, increased the performance, and made everything feel smoother — all for a better smart home experience.",
     "channel": null,
     "firstSeenAt": "2026-09-19T14:42:38.600Z"
