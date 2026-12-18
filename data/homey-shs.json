@@ -1,5 +1,14 @@
 [
   {
+    "version": "13.6.1",
+    "date": "2026-12-18",
+    "dateSource": "discovered",
+    "description": "Security\n<ul>\n<li>This release includes an important security fix. We recommend updating your Homey as soon as possible.</li>\n</ul>",
+    "descriptionText": "Security\n \n- This release includes an important security fix. We recommend updating your Homey as soon as possible.",
+    "channel": null,
+    "firstSeenAt": "2026-12-18T12:48:53.682Z"
+  },
+  {
     "version": "13.6.0",
     "date": "2026-12-08",
     "dateSource": "discovered",
