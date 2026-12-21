@@ -1,5 +1,14 @@
 [
   {
+    "version": "13.7.0",
+    "date": "2026-12-21",
+    "dateSource": "official",
+    "description": "<p><strong>System</strong></p><ul><li>Various security fixes.</li></ul>",
+    "descriptionText": "System \n \n- Various security fixes.",
+    "channel": "stable, beta",
+    "firstSeenAt": "2026-12-21T15:26:55.613Z"
+  },
+  {
     "version": "13.7.0-rc.1",
     "date": "2026-12-14",
     "dateSource": "official",
