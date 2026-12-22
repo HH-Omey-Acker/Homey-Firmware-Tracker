@@ -1,5 +1,14 @@
 [
   {
+    "version": "1.18.27",
+    "date": "2026-12-22",
+    "dateSource": "discovered",
+    "description": "December 21, 2026\n<ul>\n<li>Improved how unsaved Flow edits are preserved when saving, navigating, or reconnecting to Homey.</li>\n<li>Improved copying, pasting, dragging, and undoing changes in Advanced Flow.</li>\n<li>Improved Flow card validation and keyboard accessibility.</li>\n<li>Fixed outdated device names appearing in Flow cards.</li>\n<li>Improved sidebar animations and prevented content from shifting while opening and closing.</li>\n</ul>",
+    "descriptionText": "December 21, 2026\n \n- Improved how unsaved Flow edits are preserved when saving, navigating, or reconnecting to Homey.\n- Improved copying, pasting, dragging, and undoing changes in Advanced Flow.\n- Improved Flow card validation and keyboard accessibility.\n- Fixed outdated device names appearing in Flow cards.\n- Improved sidebar animations and prevented content from shifting while opening and closing.",
+    "channel": null,
+    "firstSeenAt": "2026-12-22T00:38:06.401Z"
+  },
+  {
     "version": "1.18.26",
     "date": "2026-12-16",
     "dateSource": "discovered",
