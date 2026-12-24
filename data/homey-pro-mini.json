@@ -1,5 +1,14 @@
 [
   {
+    "version": "13.7.1-rc.5",
+    "date": "2026-12-24",
+    "dateSource": "discovered",
+    "description": "<p><strong>System</strong></p>\n<ul>\n<li>Various security fixes.</li>\n</ul>\n<p><strong>Flows</strong></p>\n<ul>\n<li>Calculations between {{ and }} in a Flow card now only use the text of the Flow itself, not the value of a tag.</li>\n</ul>",
+    "descriptionText": "System \n \n- Various security fixes.\n Flows \n \n- Calculations between {{ and }} in a Flow card now only use the text of the Flow itself, not the value of a tag.",
+    "channel": "beta",
+    "firstSeenAt": "2026-12-24T13:55:26.809Z"
+  },
+  {
     "version": "13.7.1-rc.4",
     "date": "2026-12-23",
     "dateSource": "discovered",
