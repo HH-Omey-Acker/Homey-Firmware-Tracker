@@ -1,5 +1,14 @@
 [
   {
+    "version": "1.18.28",
+    "date": "2026-12-27",
+    "dateSource": "discovered",
+    "description": "December 27, 2026\n<ul>\n<li>Renamed the Flows tab to Automation and added a new overview for creating Flows and Advanced Flows.</li>\n<li>Added a Move menu to easily organize Flows, Advanced Flows, and folders.</li>\n</ul>",
+    "descriptionText": "December 27, 2026\n \n- Renamed the Flows tab to Automation and added a new overview for creating Flows and Advanced Flows.\n- Added a Move menu to easily organize Flows, Advanced Flows, and folders.",
+    "channel": null,
+    "firstSeenAt": "2026-12-27T13:20:55.712Z"
+  },
+  {
     "version": "1.18.27",
     "date": "2026-12-22",
     "dateSource": "discovered",
