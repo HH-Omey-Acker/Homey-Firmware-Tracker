@@ -1,5 +1,14 @@
 [
   {
+    "version": "1.18.29",
+    "date": "2026-12-28",
+    "dateSource": "discovered",
+    "description": "December 28, 2026\n<ul>\n<li>Improved live camera playback and error handling when a camera fails to connect.</li>\n<li>Improved weather updates on the Home screen.</li>\n<li>Improved keyboard navigation and focus indicators across the web app.</li>\n<li>Improved the appearance of disabled switches in light and dark mode.</li>\n<li>Added missing translations in Settings, Installer, and Premium.</li>\n</ul>",
+    "descriptionText": "December 28, 2026\n \n- Improved live camera playback and error handling when a camera fails to connect.\n- Improved weather updates on the Home screen.\n- Improved keyboard navigation and focus indicators across the web app.\n- Improved the appearance of disabled switches in light and dark mode.\n- Added missing translations in Settings, Installer, and Premium.",
+    "channel": null,
+    "firstSeenAt": "2026-12-28T22:30:05.935Z"
+  },
+  {
     "version": "1.18.28",
     "date": "2026-12-27",
     "dateSource": "discovered",
