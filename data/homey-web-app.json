@@ -1,5 +1,14 @@
 [
   {
+    "version": "1.18.30",
+    "date": "2026-12-31",
+    "dateSource": "discovered",
+    "description": "December 30, 2026\n<ul>\n<li>Added zoom controls and Fit to screen to the Advanced Flow editor.</li>\n<li>Improved the Move menu in Automation by showing nested folders in the same order as the sidebar and highlighting the current folder.</li>\n<li>Improved filtering of Flows linked to devices and Moods.</li>\n<li>Fixed crashes that could occur when adding devices or editing Flows.</li>\n</ul>",
+    "descriptionText": "December 30, 2026\n \n- Added zoom controls and Fit to screen to the Advanced Flow editor.\n- Improved the Move menu in Automation by showing nested folders in the same order as the sidebar and highlighting the current folder.\n- Improved filtering of Flows linked to devices and Moods.\n- Fixed crashes that could occur when adding devices or editing Flows.",
+    "channel": null,
+    "firstSeenAt": "2026-12-31T06:25:15.787Z"
+  },
+  {
     "version": "1.18.29",
     "date": "2026-12-28",
     "dateSource": "discovered",
