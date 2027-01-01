@@ -1,5 +1,14 @@
 [
   {
+    "version": "1.18.31",
+    "date": "2027-01-01",
+    "dateSource": "discovered",
+    "description": "January 1, 2027\n<ul>\n<li>Added warnings in Advanced Flow when an ALL card has connections that can never run together.</li>\n<li>Improved device dragging and reordering of favorite devices.</li>\n<li>Fixed a crash when searching for Tags in Flow and Advanced Flow.</li>\n<li>Fixed extra context menu actions not appearing when holding Alt or Option before opening the menu.</li>\n</ul>",
+    "descriptionText": "January 1, 2027\n \n- Added warnings in Advanced Flow when an ALL card has connections that can never run together.\n- Improved device dragging and reordering of favorite devices.\n- Fixed a crash when searching for Tags in Flow and Advanced Flow.\n- Fixed extra context menu actions not appearing when holding Alt or Option before opening the menu.",
+    "channel": null,
+    "firstSeenAt": "2027-01-01T19:53:48.994Z"
+  },
+  {
     "version": "1.18.30",
     "date": "2026-12-31",
     "dateSource": "discovered",
