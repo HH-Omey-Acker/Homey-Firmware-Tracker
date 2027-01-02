@@ -1,5 +1,14 @@
 [
   {
+    "version": "1.18.32",
+    "date": "2027-01-02",
+    "dateSource": "discovered",
+    "description": "January 1, 2027\n<ul>\n<li>Improved navigation between device control tabs, with scrolling and arrows when more tabs are available.</li>\n<li>Improved how Homey updates your account and available Homeys when opening the Web App.</li>\n<li>Fixed an issue where opening a link to a newly added Homey could fail.</li>\n<li>Improved the reliability of installer handovers.</li>\n<li>Improved screen reader support for device statuses.</li>\n</ul>",
+    "descriptionText": "January 1, 2027\n \n- Improved navigation between device control tabs, with scrolling and arrows when more tabs are available.\n- Improved how Homey updates your account and available Homeys when opening the Web App.\n- Fixed an issue where opening a link to a newly added Homey could fail.\n- Improved the reliability of installer handovers.\n- Improved screen reader support for device statuses.",
+    "channel": null,
+    "firstSeenAt": "2027-01-02T06:21:18.090Z"
+  },
+  {
     "version": "1.18.31",
     "date": "2027-01-01",
     "dateSource": "discovered",
